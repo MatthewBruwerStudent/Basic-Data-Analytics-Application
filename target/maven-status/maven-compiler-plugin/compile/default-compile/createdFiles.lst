@@ -1,0 +1,4 @@
+com\mycompany\retail_inventory_forecaster\CreateGraphClass.class
+com\mycompany\retail_inventory_forecaster\ProductCalculationsClass.class
+com\mycompany\retail_inventory_forecaster\FileHandling.class
+com\mycompany\retail_inventory_forecaster\Retail_Inventory_Forecaster.class

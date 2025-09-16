@@ -1,0 +1,26 @@
+[
+  {
+    "Product Name": "Apple",
+    "Supplier Name": "Fruit Supplier Inc.",
+    "Product Buy Price": "5.00",
+    "Product Sell Price": "7.50",
+    "Stock Left": 23,
+    "Quantity Sell History": [8, 5, 6, 5, 7, 6, 7, 7]
+  },
+  {
+    "Product Name": "Banana",
+    "Supplier Name": "Tropical Co.",
+    "Product Buy Price": "3.00",
+    "Product Sell Price": "5.00",
+    "Stock Left": 12,
+    "Quantity Sell History": [4, 6, 5, 3, 5]
+  },
+  {
+    "Product Name": "Computers",
+    "Supplier Name": "Computer Maker Dudes",
+    "Product Buy Price": "15999.00",
+    "Product Sell Price": "25999.00",
+    "Stock Left": 20,
+    "Quantity Sell History": [1, 2, 3, 3, 5, 2, 2, 0, 3]
+  }
+]
